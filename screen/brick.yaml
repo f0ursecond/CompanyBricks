@@ -1,0 +1,9 @@
+name: screen
+description: Generate screen and cubits with my own style
+version: 0.1.0
+
+vars:
+  name:
+    type: string
+    description: xyz
+    prompt: Jeneng screen mu opo?
