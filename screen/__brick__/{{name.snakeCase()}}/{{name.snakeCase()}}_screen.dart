@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '{{#use_material}}package:material_ui/material_ui.dart{{/use_material}}{{^use_material}}package:flutter/material.dart{{/use_material}}';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import 'cubit/{{name.snakeCase()}}_cubit.dart';

@@ -1,3 +1,5 @@
 bricks:
   screen:
     path: ./screen
+  screen_only:
+    path: ./screen_only

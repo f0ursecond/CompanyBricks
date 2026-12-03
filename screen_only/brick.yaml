@@ -1,0 +1,14 @@
+name: screen_only
+description: Generate a screen file without cubit or folder
+version: 0.1.0
+
+vars:
+  name:
+    type: string
+    description: Screen name
+    prompt: Jeneng screen mu opo?
+  use_material:
+    type: boolean
+    description: Pakai Material UI
+    prompt: Nganggo material ui opo ora ?
+    default: true

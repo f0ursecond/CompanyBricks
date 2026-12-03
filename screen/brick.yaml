@@ -1,9 +1,14 @@
 name: screen
 description: Generate screen and cubits with my own style
-version: 0.2.0
+version: 0.3.0
 
 vars:
   name:
     type: string
-    description: xyz
+    description: Screen name
     prompt: Jeneng screen mu opo?
+  use_material:
+    type: boolean
+    description: Pakai Material UI
+    prompt: Nganggo material ui opo ora ?
+    default: true

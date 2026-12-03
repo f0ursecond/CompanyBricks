@@ -7,6 +7,7 @@ Mason bricks for company Flutter projects.
 | Brick | Description |
 |---|---|
 | `screen` | Screen widget + Cubit + State |
+| `screen_only` | Single screen file, no cubit, no folder |
 
 ## Usage
 

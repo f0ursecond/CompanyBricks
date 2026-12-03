@@ -7,6 +7,7 @@ Generates a screen widget with a Cubit and an empty State.
 | Name | Type | Description |
 |---|---|---|
 | `name` | string | Screen name, e.g. `login` |
+| `use_material` | boolean | Import `material_ui` instead of `flutter/material.dart` (default `true`) |
 
 ## Usage
 
